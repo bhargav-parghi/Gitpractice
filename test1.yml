@@ -13,5 +13,4 @@ spec:
         app: project-ai
     spec:
       containers:
-      - name: project-ai-container 
-        image: nginx:latest
+    
